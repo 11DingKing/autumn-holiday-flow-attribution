@@ -1,0 +1,5 @@
+claim_id,destination,sources,first,last,claim_type,reported_count,status,issued_at
+CL1,R1,A,2026-11-12,2026-11-14,net,21,issued,2026-11-20
+CL2,R2,A|B,2026-11-12,2026-11-22,net,30,filed,
+CL3,R1,A,2026-11-12,2026-11-14,receiving,18,filed,
+CL4,R2,C,2026-11-25,2026-12-01,receiving,17,filed,

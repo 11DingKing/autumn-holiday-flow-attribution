@@ -1,0 +1,5 @@
+source,destination,departure,pressure,reason
+D,R1,2026-11-13,binding,其他来源的团约集中占用
+A,R2,2026-11-13,closed,索道检修
+B,R1,2026-11-20,binding,接待场次已满
+C,R1,2026-11-27,binding,其他来源提前团约

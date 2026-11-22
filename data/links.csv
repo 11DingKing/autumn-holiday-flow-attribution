@@ -1,0 +1,4 @@
+link_id,earlier,later,relation,recorded_at
+L1,TX1,TX2,equivalent,2026-11-17
+L2,TX3,TX4,possible,2026-11-21
+L3,TX5,TX6,possible,2026-12-04
