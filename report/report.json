@@ -1,0 +1,3158 @@
+{
+  "as_of": "2026-12-10",
+  "data_range": [
+    "2026-11-01",
+    "2026-12-07"
+  ],
+  "inputs": {
+    "trips_total": 894,
+    "visible_trips": {
+      "strict": 894,
+      "loose": 894
+    },
+    "visible_links": {
+      "strict": 1,
+      "loose": 3
+    },
+    "calendars": [
+      {
+        "calendar_id": "C-A1",
+        "source": "A",
+        "grade": "P",
+        "version": 1,
+        "issued_at": "2026-10-17"
+      },
+      {
+        "calendar_id": "C-A2",
+        "source": "A",
+        "grade": "P",
+        "version": 2,
+        "issued_at": "2026-11-21"
+      },
+      {
+        "calendar_id": "C-A3",
+        "source": "A",
+        "grade": "M",
+        "version": 1,
+        "issued_at": "2026-10-17"
+      },
+      {
+        "calendar_id": "C-B1",
+        "source": "B",
+        "grade": "P",
+        "version": 1,
+        "issued_at": "2026-10-18"
+      },
+      {
+        "calendar_id": "C-C1",
+        "source": "C",
+        "grade": "P",
+        "version": 1,
+        "issued_at": "2026-10-20"
+      },
+      {
+        "calendar_id": "C-D1",
+        "source": "D",
+        "grade": "P",
+        "version": 1,
+        "issued_at": "2026-10-18"
+      },
+      {
+        "calendar_id": "C-E1",
+        "source": "E",
+        "grade": "P",
+        "version": 1,
+        "issued_at": "2026-11-01"
+      }
+    ]
+  },
+  "exposure": {
+    "A:M": {
+      "calendar_id": "C-A3",
+      "version": 1,
+      "announced": [
+        "2026-11-13",
+        "2026-11-14"
+      ],
+      "holidays": [
+        "2026-11-13",
+        "2026-11-14"
+      ],
+      "front_shoulder": [
+        "2026-11-06",
+        "2026-11-12"
+      ],
+      "back_shoulder": [
+        "2026-11-15",
+        "2026-11-21"
+      ]
+    },
+    "A:P": {
+      "calendar_id": "C-A2",
+      "version": 2,
+      "announced": [
+        "2026-11-12",
+        "2026-11-14"
+      ],
+      "holidays": [
+        "2026-11-12",
+        "2026-11-14"
+      ],
+      "front_shoulder": [
+        "2026-11-05",
+        "2026-11-11"
+      ],
+      "back_shoulder": [
+        "2026-11-15",
+        "2026-11-21"
+      ]
+    },
+    "B:P": {
+      "calendar_id": "C-B1",
+      "version": 1,
+      "announced": [
+        "2026-11-19",
+        "2026-11-21"
+      ],
+      "holidays": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21"
+      ],
+      "front_shoulder": [
+        "2026-11-12",
+        "2026-11-18"
+      ],
+      "back_shoulder": [
+        "2026-11-22",
+        "2026-11-28"
+      ]
+    },
+    "C:P": {
+      "calendar_id": "C-C1",
+      "version": 1,
+      "announced": [
+        "2026-11-26",
+        "2026-11-28"
+      ],
+      "holidays": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "front_shoulder": [
+        "2026-11-19",
+        "2026-11-25"
+      ],
+      "back_shoulder": [
+        "2026-11-29",
+        "2026-12-05"
+      ]
+    },
+    "D:P": {
+      "calendar_id": "C-D1",
+      "version": 1,
+      "announced": null,
+      "holidays": [],
+      "front_shoulder": null,
+      "back_shoulder": null
+    },
+    "E:P": {
+      "calendar_id": "C-E1",
+      "version": 1,
+      "announced": [
+        "2026-11-29",
+        "2026-12-01"
+      ],
+      "holidays": [
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "front_shoulder": [
+        "2026-11-22",
+        "2026-11-28"
+      ],
+      "back_shoulder": [
+        "2026-12-02",
+        "2026-12-08"
+      ]
+    }
+  },
+  "comparability": {
+    "complete_ranges": {
+      "A": [
+        [
+          "2026-11-01",
+          "2026-12-07"
+        ]
+      ],
+      "B": [
+        [
+          "2026-11-01",
+          "2026-11-19"
+        ],
+        [
+          "2026-11-22",
+          "2026-12-07"
+        ]
+      ],
+      "C": [
+        [
+          "2026-11-01",
+          "2026-12-07"
+        ]
+      ],
+      "D": [
+        [
+          "2026-11-01",
+          "2026-12-07"
+        ]
+      ],
+      "E": [
+        [
+          "2026-11-09",
+          "2026-11-29"
+        ],
+        [
+          "2026-12-01",
+          "2026-12-07"
+        ]
+      ]
+    },
+    "route_marks": [
+      {
+        "route": "A→R2",
+        "day": "2026-11-13",
+        "pressure": "closed",
+        "reason": "索道检修"
+      },
+      {
+        "route": "D→R1",
+        "day": "2026-11-13",
+        "pressure": "binding",
+        "reason": "其他来源的团约集中占用"
+      },
+      {
+        "route": "B→R1",
+        "day": "2026-11-20",
+        "pressure": "binding",
+        "reason": "接待场次已满"
+      },
+      {
+        "route": "C→R1",
+        "day": "2026-11-27",
+        "pressure": "binding",
+        "reason": "其他来源提前团约"
+      }
+    ]
+  },
+  "maturity": {},
+  "reconciliation": {
+    "strict": {
+      "visible_trips": 894,
+      "completed_trips": 893,
+      "cancelled_trips": 1,
+      "outings": 893,
+      "merge_reduction": 0,
+      "rooms": 1670,
+      "entries": 2865,
+      "merged_groups": [
+        {
+          "legs": [
+            "TX2",
+            "TX1"
+          ],
+          "by": [
+            "L1"
+          ]
+        }
+      ],
+      "candidate_outings": [
+        {
+          "legs": [
+            "TX3"
+          ],
+          "candidates": [
+            "A:P",
+            "B:P"
+          ]
+        },
+        {
+          "legs": [
+            "TX4"
+          ],
+          "candidates": [
+            "A:P",
+            "B:P"
+          ]
+        }
+      ]
+    },
+    "loose": {
+      "visible_trips": 894,
+      "completed_trips": 893,
+      "cancelled_trips": 1,
+      "outings": 891,
+      "merge_reduction": 2,
+      "rooms": 1670,
+      "entries": 2865,
+      "merged_groups": [
+        {
+          "legs": [
+            "TX2",
+            "TX1"
+          ],
+          "by": [
+            "L1"
+          ]
+        },
+        {
+          "legs": [
+            "TX3",
+            "TX4"
+          ],
+          "by": [
+            "L2"
+          ]
+        },
+        {
+          "legs": [
+            "TX5",
+            "TX6"
+          ],
+          "by": [
+            "L3"
+          ]
+        }
+      ],
+      "candidate_outings": [
+        {
+          "legs": [
+            "TX3",
+            "TX4"
+          ],
+          "candidates": [
+            "A:P",
+            "B:P"
+          ]
+        }
+      ]
+    }
+  },
+  "decomposition": {
+    "A": {
+      "units": {
+        "outings": {
+          "destinations": {
+            "R1": {
+              "window": [
+                1.5,
+                2.5
+              ],
+              "shoulder": [
+                -2.333,
+                -2.333
+              ],
+              "total": [
+                -0.833,
+                0.167
+              ]
+            },
+            "R2": {
+              "window": [
+                1.0,
+                1.0
+              ],
+              "shoulder": [
+                0.5,
+                0.5
+              ],
+              "total": [
+                1.5,
+                1.5
+              ]
+            },
+            "OUT": {
+              "window": [
+                1.0,
+                1.0
+              ],
+              "shoulder": [
+                -0.167,
+                0.833
+              ],
+              "total": [
+                0.833,
+                1.833
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                -0.333,
+                -0.333
+              ],
+              "total": [
+                -0.833,
+                -0.833
+              ]
+            }
+          }
+        },
+        "rooms": {
+          "destinations": {
+            "R1": {
+              "window": [
+                1.5,
+                4.5
+              ],
+              "shoulder": [
+                -4.0,
+                -4.0
+              ],
+              "total": [
+                -2.5,
+                0.5
+              ]
+            },
+            "R2": {
+              "window": [
+                2.5,
+                2.5
+              ],
+              "shoulder": [
+                4.5,
+                4.5
+              ],
+              "total": [
+                7.0,
+                7.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                4.0,
+                4.0
+              ],
+              "shoulder": [
+                -1.167,
+                -0.167
+              ],
+              "total": [
+                2.833,
+                3.833
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -3.0,
+                -3.0
+              ],
+              "shoulder": [
+                -6.5,
+                -6.5
+              ],
+              "total": [
+                -9.5,
+                -9.5
+              ]
+            }
+          }
+        },
+        "entries": {
+          "destinations": {
+            "R1": {
+              "window": [
+                5.5,
+                11.5
+              ],
+              "shoulder": [
+                -7.0,
+                -7.0
+              ],
+              "total": [
+                -1.5,
+                4.5
+              ]
+            },
+            "R2": {
+              "window": [
+                4.5,
+                4.5
+              ],
+              "shoulder": [
+                -1.0,
+                -1.0
+              ],
+              "total": [
+                3.5,
+                3.5
+              ]
+            },
+            "OUT": {
+              "window": [
+                7.5,
+                7.5
+              ],
+              "shoulder": [
+                -0.333,
+                1.667
+              ],
+              "total": [
+                7.167,
+                9.167
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -5.0,
+                -5.0
+              ],
+              "shoulder": [
+                0.333,
+                0.333
+              ],
+              "total": [
+                -4.667,
+                -4.667
+              ]
+            }
+          }
+        }
+      },
+      "derived": {
+        "strict": {
+          "net": [
+            0.667,
+            2.667
+          ],
+          "date_shift": [
+            1.333,
+            2.333
+          ],
+          "redistribution": [
+            0.833,
+            1.667
+          ]
+        },
+        "loose": {
+          "net": [
+            0.667,
+            1.667
+          ],
+          "date_shift": [
+            2.333,
+            2.333
+          ],
+          "redistribution": [
+            0.833,
+            1.667
+          ]
+        }
+      },
+      "notes": [
+        "UNKNOWN: 节前段日均 0.8 与节后段日均 2.6 相差超过25%,节前走势不稳,结果仅作描述"
+      ],
+      "baseline": {
+        "R1": {
+          "mean_daily": 1.65,
+          "weekend_share": 0.455,
+          "pre_mean": 1.5,
+          "post_mean": 1.643
+        },
+        "R2": {
+          "mean_daily": 1.45,
+          "weekend_share": 0.483,
+          "pre_mean": 1.5,
+          "post_mean": 1.381
+        },
+        "OUT": {
+          "mean_daily": 0.75,
+          "weekend_share": 0.333,
+          "pre_mean": 0.75,
+          "post_mean": 0.738
+        },
+        "UNKNOWN": {
+          "mean_daily": 0.75,
+          "weekend_share": 0.6,
+          "pre_mean": 0.25,
+          "post_mean": 0.833
+        }
+      },
+      "detail": {
+        "R1": {
+          "holiday": {
+            "actual": 3.0,
+            "expected": 3.5,
+            "days": 2,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 3.0,
+            "expected": 1.0,
+            "days": 1,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 10.0,
+            "expected": 11.17,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 10.0,
+            "expected": 11.17,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "R2": {
+          "holiday": {
+            "actual": 4.0,
+            "expected": 3.0,
+            "days": 2,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [
+              [
+                "2026-11-13",
+                "路向关闭"
+              ]
+            ],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 10.0,
+            "expected": 9.75,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 10.0,
+            "expected": 9.75,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "OUT": {
+          "holiday": {
+            "actual": 2.0,
+            "expected": 1.5,
+            "days": 2,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 1.0,
+            "expected": 0.5,
+            "days": 1,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 4.0,
+            "expected": 5.08,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 6.0,
+            "expected": 5.08,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "UNKNOWN": {
+          "holiday": {
+            "actual": 2.0,
+            "expected": 2.0,
+            "days": 2,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.5,
+            "days": 1,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 4.0,
+            "expected": 5.17,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 6.0,
+            "expected": 5.17,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        }
+      }
+    },
+    "B": {
+      "units": {
+        "outings": {
+          "destinations": {
+            "R1": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                1.167,
+                2.167
+              ],
+              "total": [
+                0.667,
+                1.667
+              ]
+            },
+            "R2": {
+              "window": [
+                -1.5,
+                -1.5
+              ],
+              "shoulder": [
+                0.833,
+                0.833
+              ],
+              "total": [
+                -0.667,
+                -0.667
+              ]
+            },
+            "OUT": {
+              "window": [
+                0.5,
+                0.5
+              ],
+              "shoulder": [
+                0.333,
+                1.333
+              ],
+              "total": [
+                0.833,
+                1.833
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                1.333,
+                1.333
+              ],
+              "total": [
+                0.833,
+                0.833
+              ]
+            }
+          }
+        },
+        "rooms": {
+          "destinations": {
+            "R1": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                4.0,
+                7.0
+              ],
+              "total": [
+                3.5,
+                6.5
+              ]
+            },
+            "R2": {
+              "window": [
+                -2.5,
+                -2.5
+              ],
+              "shoulder": [
+                0.333,
+                0.333
+              ],
+              "total": [
+                -2.167,
+                -2.167
+              ]
+            },
+            "OUT": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                0.667,
+                1.667
+              ],
+              "total": [
+                0.167,
+                1.167
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -1.0,
+                -1.0
+              ],
+              "shoulder": [
+                2.667,
+                2.667
+              ],
+              "total": [
+                1.667,
+                1.667
+              ]
+            }
+          }
+        },
+        "entries": {
+          "destinations": {
+            "R1": {
+              "window": [
+                -2.5,
+                -2.5
+              ],
+              "shoulder": [
+                -0.5,
+                5.5
+              ],
+              "total": [
+                -3.0,
+                3.0
+              ]
+            },
+            "R2": {
+              "window": [
+                -3.5,
+                -3.5
+              ],
+              "shoulder": [
+                4.833,
+                4.833
+              ],
+              "total": [
+                1.333,
+                1.333
+              ]
+            },
+            "OUT": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                4.167,
+                6.167
+              ],
+              "total": [
+                4.167,
+                6.167
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -1.5,
+                -1.5
+              ],
+              "shoulder": [
+                1.5,
+                1.5
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "derived": {
+        "strict": {
+          "net": [
+            1.667,
+            3.667
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            0.667,
+            0.667
+          ]
+        },
+        "loose": {
+          "net": [
+            1.667,
+            2.667
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            0.667,
+            0.667
+          ]
+        }
+      },
+      "notes": [
+        "OUT: 节前段日均 3.1 与节后段日均 1.7 相差超过25%,节前走势不稳,结果仅作描述",
+        "R2: 节前段日均 6.2 与节后段日均 3.8 相差超过25%,节前走势不稳,结果仅作描述",
+        "UNKNOWN: 节前段日均 2.6 与节后段日均 1.8 相差超过25%,节前走势不稳,结果仅作描述"
+      ],
+      "baseline": {
+        "R1": {
+          "mean_daily": 1.6,
+          "weekend_share": 0.406,
+          "pre_mean": 1.857,
+          "post_mean": 1.429
+        },
+        "R2": {
+          "mean_daily": 1.65,
+          "weekend_share": 0.424,
+          "pre_mean": 2.0,
+          "post_mean": 1.214
+        },
+        "OUT": {
+          "mean_daily": 0.75,
+          "weekend_share": 0.4,
+          "pre_mean": 0.929,
+          "post_mean": 0.571
+        },
+        "UNKNOWN": {
+          "mean_daily": 0.7,
+          "weekend_share": 0.357,
+          "pre_mean": 0.786,
+          "post_mean": 0.571
+        }
+      },
+      "detail": {
+        "R1": {
+          "holiday": {
+            "actual": 1.0,
+            "expected": 1.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-20",
+                "覆盖partial"
+              ],
+              [
+                "2026-11-21",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 14.0,
+            "expected": 11.42,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 10.0,
+            "expected": 11.42,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "R2": {
+          "holiday": {
+            "actual": 0.0,
+            "expected": 1.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-20",
+                "覆盖partial"
+              ],
+              [
+                "2026-11-21",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 14.0,
+            "expected": 11.58,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 10.0,
+            "expected": 11.58,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "OUT": {
+          "holiday": {
+            "actual": 1.0,
+            "expected": 0.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-20",
+                "覆盖partial"
+              ],
+              [
+                "2026-11-21",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 6.0,
+            "expected": 5.33,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 5.0,
+            "expected": 5.33,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "UNKNOWN": {
+          "holiday": {
+            "actual": 0.0,
+            "expected": 0.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-20",
+                "覆盖partial"
+              ],
+              [
+                "2026-11-21",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 7.0,
+            "expected": 4.83,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 4.0,
+            "expected": 4.83,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        }
+      }
+    },
+    "C": {
+      "units": {
+        "outings": {
+          "destinations": {
+            "R1": {
+              "window": [
+                -0.5,
+                0.5
+              ],
+              "shoulder": [
+                0.833,
+                0.833
+              ],
+              "total": [
+                0.333,
+                1.333
+              ]
+            },
+            "R2": {
+              "window": [
+                -1.0,
+                -1.0
+              ],
+              "shoulder": [
+                -0.333,
+                -0.333
+              ],
+              "total": [
+                -1.333,
+                -1.333
+              ]
+            },
+            "OUT": {
+              "window": [
+                1.0,
+                1.0
+              ],
+              "shoulder": [
+                2.0,
+                2.0
+              ],
+              "total": [
+                3.0,
+                3.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -1.5,
+                -1.5
+              ],
+              "shoulder": [
+                -2.167,
+                -2.167
+              ],
+              "total": [
+                -3.667,
+                -3.667
+              ]
+            }
+          }
+        },
+        "rooms": {
+          "destinations": {
+            "R1": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                3.333,
+                3.333
+              ],
+              "total": [
+                2.833,
+                2.833
+              ]
+            },
+            "R2": {
+              "window": [
+                -3.5,
+                -3.5
+              ],
+              "shoulder": [
+                0.5,
+                0.5
+              ],
+              "total": [
+                -3.0,
+                -3.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                2.5,
+                2.5
+              ],
+              "shoulder": [
+                0.5,
+                0.5
+              ],
+              "total": [
+                3.0,
+                3.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -3.5,
+                -3.5
+              ],
+              "shoulder": [
+                -4.667,
+                -4.667
+              ],
+              "total": [
+                -8.167,
+                -8.167
+              ]
+            }
+          }
+        },
+        "entries": {
+          "destinations": {
+            "R1": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "R2": {
+              "window": [
+                -1.5,
+                -1.5
+              ],
+              "shoulder": [
+                1.167,
+                1.167
+              ],
+              "total": [
+                -0.333,
+                -0.333
+              ]
+            },
+            "OUT": {
+              "window": [
+                6.0,
+                6.0
+              ],
+              "shoulder": [
+                8.667,
+                8.667
+              ],
+              "total": [
+                14.667,
+                14.667
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -8.5,
+                -8.5
+              ],
+              "shoulder": [
+                -10.167,
+                -10.167
+              ],
+              "total": [
+                -18.667,
+                -18.667
+              ]
+            }
+          }
+        }
+      },
+      "derived": {
+        "strict": {
+          "net": [
+            -0.667,
+            -0.667
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            4.333,
+            4.333
+          ]
+        },
+        "loose": {
+          "net": [
+            -1.667,
+            -1.667
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            3.333,
+            3.333
+          ]
+        }
+      },
+      "notes": [
+        "R1: 节前段日均 5.2 与节后段日均 9.0 相差超过25%,节前走势不稳,结果仅作描述",
+        "R2: 节前段日均 5.5 与节后段日均 8.5 相差超过25%,节前走势不稳,结果仅作描述"
+      ],
+      "baseline": {
+        "R1": {
+          "mean_daily": 1.8,
+          "weekend_share": 0.417,
+          "pre_mean": 1.69,
+          "post_mean": 2.5
+        },
+        "R2": {
+          "mean_daily": 1.85,
+          "weekend_share": 0.378,
+          "pre_mean": 1.762,
+          "post_mean": 2.5
+        },
+        "OUT": {
+          "mean_daily": 0.9,
+          "weekend_share": 0.333,
+          "pre_mean": 0.857,
+          "post_mean": 1.0
+        },
+        "UNKNOWN": {
+          "mean_daily": 1.0,
+          "weekend_share": 0.45,
+          "pre_mean": 1.024,
+          "post_mean": 1.0
+        }
+      },
+      "detail": {
+        "R1": {
+          "holiday": {
+            "actual": 5.0,
+            "expected": 4.5,
+            "days": 3,
+            "dropped": [],
+            "binding": [
+              [
+                "2026-11-27",
+                "其他来源提前团约"
+              ]
+            ]
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 14.0,
+            "expected": 12.08,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 11.0,
+            "expected": 12.08,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "R2": {
+          "holiday": {
+            "actual": 4.0,
+            "expected": 5.0,
+            "days": 3,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 13.0,
+            "expected": 12.67,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 12.0,
+            "expected": 12.67,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "OUT": {
+          "holiday": {
+            "actual": 3.0,
+            "expected": 2.0,
+            "days": 3,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 8.0,
+            "expected": 6.0,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 6.0,
+            "expected": 6.0,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "UNKNOWN": {
+          "holiday": {
+            "actual": 2.0,
+            "expected": 3.5,
+            "days": 3,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 6.0,
+            "expected": 7.08,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 6.0,
+            "expected": 7.08,
+            "days": 7,
+            "dropped": [],
+            "binding": []
+          }
+        }
+      }
+    },
+    "D": {
+      "units": {
+        "outings": {
+          "destinations": {
+            "R1": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "R2": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "rooms": {
+          "destinations": {
+            "R1": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "R2": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "entries": {
+          "destinations": {
+            "R1": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "R2": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                0.0,
+                0.0
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "derived": {
+        "strict": {
+          "net": [
+            0.0,
+            0.0
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            0.0,
+            0.0
+          ]
+        },
+        "loose": {
+          "net": [
+            0.0,
+            0.0
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "notes": [],
+      "baseline": {
+        "R1": {
+          "mean_daily": 1.667,
+          "weekend_share": 0.417,
+          "pre_mean": 0.0,
+          "post_mean": 1.648
+        },
+        "R2": {
+          "mean_daily": 1.73,
+          "weekend_share": 0.406,
+          "pre_mean": 0.0,
+          "post_mean": 1.729
+        },
+        "OUT": {
+          "mean_daily": 0.784,
+          "weekend_share": 0.448,
+          "pre_mean": 0.0,
+          "post_mean": 0.776
+        },
+        "UNKNOWN": {
+          "mean_daily": 0.865,
+          "weekend_share": 0.375,
+          "pre_mean": 0.0,
+          "post_mean": 0.862
+        }
+      },
+      "detail": {
+        "R1": {
+          "holiday": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "R2": {
+          "holiday": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "OUT": {
+          "holiday": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          }
+        },
+        "UNKNOWN": {
+          "holiday": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          }
+        }
+      }
+    },
+    "E": {
+      "units": {
+        "outings": {
+          "destinations": {
+            "R1": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                -1.5,
+                -1.5
+              ],
+              "total": [
+                -2.0,
+                -2.0
+              ]
+            },
+            "R2": {
+              "window": [
+                0.5,
+                0.5
+              ],
+              "shoulder": [
+                -1.5,
+                -1.5
+              ],
+              "total": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                0.5,
+                0.5
+              ],
+              "shoulder": [
+                -0.5,
+                -0.5
+              ],
+              "total": [
+                0.0,
+                0.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                -0.5,
+                -0.5
+              ],
+              "total": [
+                -1.0,
+                -1.0
+              ]
+            }
+          }
+        },
+        "rooms": {
+          "destinations": {
+            "R1": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                -6.0,
+                -6.0
+              ],
+              "total": [
+                -6.0,
+                -6.0
+              ]
+            },
+            "R2": {
+              "window": [
+                2.0,
+                2.0
+              ],
+              "shoulder": [
+                2.0,
+                2.0
+              ],
+              "total": [
+                4.0,
+                4.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                -3.5,
+                -3.5
+              ],
+              "total": [
+                -4.0,
+                -4.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -0.5,
+                -0.5
+              ],
+              "shoulder": [
+                -2.5,
+                -2.5
+              ],
+              "total": [
+                -3.0,
+                -3.0
+              ]
+            }
+          }
+        },
+        "entries": {
+          "destinations": {
+            "R1": {
+              "window": [
+                -2.0,
+                -2.0
+              ],
+              "shoulder": [
+                -8.0,
+                -8.0
+              ],
+              "total": [
+                -10.0,
+                -10.0
+              ]
+            },
+            "R2": {
+              "window": [
+                2.5,
+                2.5
+              ],
+              "shoulder": [
+                -5.5,
+                -5.5
+              ],
+              "total": [
+                -3.0,
+                -3.0
+              ]
+            },
+            "OUT": {
+              "window": [
+                0.0,
+                0.0
+              ],
+              "shoulder": [
+                5.0,
+                5.0
+              ],
+              "total": [
+                5.0,
+                5.0
+              ]
+            },
+            "UNKNOWN": {
+              "window": [
+                -1.0,
+                -1.0
+              ],
+              "shoulder": [
+                -4.0,
+                -4.0
+              ],
+              "total": [
+                -5.0,
+                -5.0
+              ]
+            }
+          }
+        }
+      },
+      "derived": {
+        "strict": {
+          "net": [
+            -4.0,
+            -4.0
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            0.0,
+            0.0
+          ]
+        },
+        "loose": {
+          "net": [
+            -4.0,
+            -4.0
+          ],
+          "date_shift": [
+            0.0,
+            0.0
+          ],
+          "redistribution": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "notes": [
+        "OUT: 参考日中星期日样本不足2天,周末构成支撑不足,结果仅作描述",
+        "R1: 参考日中星期日样本不足2天,周末构成支撑不足,结果仅作描述",
+        "R2: 参考日中星期日样本不足2天,周末构成支撑不足,结果仅作描述",
+        "UNKNOWN: 参考日中星期日样本不足2天,周末构成支撑不足,结果仅作描述",
+        "后肩部 2026-12-08 起超出数据范围,肩部被截断"
+      ],
+      "baseline": {
+        "R1": {
+          "mean_daily": 1.462,
+          "weekend_share": 0.368,
+          "pre_mean": 1.5,
+          "post_mean": 0.0
+        },
+        "R2": {
+          "mean_daily": 1.385,
+          "weekend_share": 0.444,
+          "pre_mean": 1.5,
+          "post_mean": 0.0
+        },
+        "OUT": {
+          "mean_daily": 0.615,
+          "weekend_share": 0.375,
+          "pre_mean": 0.643,
+          "post_mean": 0.0
+        },
+        "UNKNOWN": {
+          "mean_daily": 0.692,
+          "weekend_share": 0.444,
+          "pre_mean": 0.714,
+          "post_mean": 0.0
+        }
+      },
+      "detail": {
+        "R1": {
+          "holiday": {
+            "actual": 1.0,
+            "expected": 1.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-29",
+                "该星期几参考不足"
+              ],
+              [
+                "2026-11-30",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 7.0,
+            "expected": 8.5,
+            "days": 6,
+            "dropped": [
+              [
+                "2026-11-22",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 7.0,
+            "expected": 7.0,
+            "days": 5,
+            "dropped": [
+              [
+                "2026-12-06",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          }
+        },
+        "R2": {
+          "holiday": {
+            "actual": 1.0,
+            "expected": 0.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-29",
+                "该星期几参考不足"
+              ],
+              [
+                "2026-11-30",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 8.0,
+            "expected": 7.5,
+            "days": 6,
+            "dropped": [
+              [
+                "2026-11-22",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 5.0,
+            "expected": 7.0,
+            "days": 5,
+            "dropped": [
+              [
+                "2026-12-06",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          }
+        },
+        "OUT": {
+          "holiday": {
+            "actual": 1.0,
+            "expected": 0.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-29",
+                "该星期几参考不足"
+              ],
+              [
+                "2026-11-30",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 3.0,
+            "expected": 3.5,
+            "days": 6,
+            "dropped": [
+              [
+                "2026-11-22",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 3.0,
+            "expected": 3.0,
+            "days": 5,
+            "dropped": [
+              [
+                "2026-12-06",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          }
+        },
+        "UNKNOWN": {
+          "holiday": {
+            "actual": 0.0,
+            "expected": 0.5,
+            "days": 1,
+            "dropped": [
+              [
+                "2026-11-29",
+                "该星期几参考不足"
+              ],
+              [
+                "2026-11-30",
+                "覆盖partial"
+              ]
+            ],
+            "binding": []
+          },
+          "hole": {
+            "actual": 0.0,
+            "expected": 0.0,
+            "days": 0,
+            "dropped": [],
+            "binding": []
+          },
+          "shoulder_front": {
+            "actual": 4.0,
+            "expected": 4.0,
+            "days": 6,
+            "dropped": [
+              [
+                "2026-11-22",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          },
+          "shoulder_back": {
+            "actual": 3.0,
+            "expected": 3.5,
+            "days": 5,
+            "dropped": [
+              [
+                "2026-12-06",
+                "该星期几参考不足"
+              ]
+            ],
+            "binding": []
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    {
+      "source": "A",
+      "destination": "R1",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "A",
+      "destination": "R1",
+      "control": "C",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "A",
+      "destination": "R1",
+      "control": "D",
+      "valid": false,
+      "reasons": [
+        "路向binding(其他来源的团约集中占用),不能作为未受影响对照"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "A",
+      "destination": "R1",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "A",
+      "destination": "R2",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "A",
+      "destination": "R2",
+      "control": "C",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 1.0
+    },
+    {
+      "source": "A",
+      "destination": "R2",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 1.0
+    },
+    {
+      "source": "A",
+      "destination": "R2",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "A",
+      "destination": "OUT",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "A",
+      "destination": "OUT",
+      "control": "C",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -2.0
+    },
+    {
+      "source": "A",
+      "destination": "OUT",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "A",
+      "destination": "OUT",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "A",
+      "destination": "UNKNOWN",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "A",
+      "destination": "UNKNOWN",
+      "control": "C",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 1.0
+    },
+    {
+      "source": "A",
+      "destination": "UNKNOWN",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "A",
+      "destination": "UNKNOWN",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -2.0
+    },
+    {
+      "source": "B",
+      "destination": "R1",
+      "control": "A",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "R1",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "R1",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 2.0
+    },
+    {
+      "source": "B",
+      "destination": "R1",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 4.0
+    },
+    {
+      "source": "B",
+      "destination": "R2",
+      "control": "A",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "R2",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "R2",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 2.0
+    },
+    {
+      "source": "B",
+      "destination": "R2",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 3.0
+    },
+    {
+      "source": "B",
+      "destination": "OUT",
+      "control": "A",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "OUT",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "OUT",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "B",
+      "destination": "OUT",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "B",
+      "destination": "UNKNOWN",
+      "control": "A",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "UNKNOWN",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "B",
+      "destination": "UNKNOWN",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -2.0
+    },
+    {
+      "source": "B",
+      "destination": "UNKNOWN",
+      "control": "E",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 1.0
+    },
+    {
+      "source": "C",
+      "destination": "R1",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 2.0
+    },
+    {
+      "source": "C",
+      "destination": "R1",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "C",
+      "destination": "R1",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 1.0
+    },
+    {
+      "source": "C",
+      "destination": "R1",
+      "control": "E",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "C",
+      "destination": "R2",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 1.0
+    },
+    {
+      "source": "C",
+      "destination": "R2",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "C",
+      "destination": "R2",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 2.0
+    },
+    {
+      "source": "C",
+      "destination": "R2",
+      "control": "E",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "C",
+      "destination": "OUT",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "C",
+      "destination": "OUT",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "C",
+      "destination": "OUT",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "C",
+      "destination": "OUT",
+      "control": "E",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "C",
+      "destination": "UNKNOWN",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "C",
+      "destination": "UNKNOWN",
+      "control": "B",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "C",
+      "destination": "UNKNOWN",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "C",
+      "destination": "UNKNOWN",
+      "control": "E",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "E",
+      "destination": "R1",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 3.0
+    },
+    {
+      "source": "E",
+      "destination": "R1",
+      "control": "B",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 3.0
+    },
+    {
+      "source": "E",
+      "destination": "R1",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "E",
+      "destination": "R1",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 1.0
+    },
+    {
+      "source": "E",
+      "destination": "R2",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 2.0
+    },
+    {
+      "source": "E",
+      "destination": "R2",
+      "control": "B",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 2.0
+    },
+    {
+      "source": "E",
+      "destination": "R2",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "E",
+      "destination": "R2",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 2.0
+    },
+    {
+      "source": "E",
+      "destination": "OUT",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "E",
+      "destination": "OUT",
+      "control": "B",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "E",
+      "destination": "OUT",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "E",
+      "destination": "OUT",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "E",
+      "destination": "UNKNOWN",
+      "control": "A",
+      "valid": true,
+      "reasons": [],
+      "control_delta": 0.0
+    },
+    {
+      "source": "E",
+      "destination": "UNKNOWN",
+      "control": "B",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    },
+    {
+      "source": "E",
+      "destination": "UNKNOWN",
+      "control": "C",
+      "valid": false,
+      "reasons": [
+        "同期在假或肩部相交"
+      ],
+      "control_delta": null
+    },
+    {
+      "source": "E",
+      "destination": "UNKNOWN",
+      "control": "D",
+      "valid": true,
+      "reasons": [],
+      "control_delta": -1.0
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL1",
+      "destination": "R1",
+      "sources": [
+        "A"
+      ],
+      "window": [
+        "2026-11-12",
+        "2026-11-14"
+      ],
+      "type": "net",
+      "unit": "outings",
+      "reported": 21,
+      "status": "issued",
+      "value_range": [
+        0.67,
+        2.67
+      ],
+      "scenario_ranges": {
+        "strict": [
+          0.67,
+          2.67
+        ],
+        "loose": [
+          0.67,
+          1.67
+        ]
+      },
+      "verdict": "revise",
+      "reasons": [
+        "申报值 21 超出口径范围 [0.7, 2.7]"
+      ],
+      "support": [
+        "A→R2 2026-11-13 路向关闭,该日剔除"
+      ],
+      "offsets": [],
+      "conflicts": [
+        "与 CL2 同引来源 A 的全去向净增;同一部分净增只能使用一次,须按共同可比范围划分",
+        "与 CL3 范围相交但口径不同(net/receiving),不可互换引用"
+      ],
+      "audit": {
+        "claim_id": "CL1",
+        "outcome": "须修订",
+        "basis_then": {
+          "as_of": "2026-11-20",
+          "calendars": {
+            "A:P": "C-A1"
+          },
+          "links_visible": {
+            "strict": 1,
+            "loose": 1
+          },
+          "trips_visible": {
+            "strict": 440,
+            "loose": 440
+          },
+          "value_range": [
+            0.0,
+            0.0
+          ],
+          "verdict": "descriptive"
+        },
+        "basis_now": {
+          "as_of": "2026-12-10",
+          "calendars": {
+            "A:P": "C-A2"
+          },
+          "links_visible": {
+            "strict": 1,
+            "loose": 3
+          },
+          "trips_visible": {
+            "strict": 894,
+            "loose": 894
+          },
+          "value_range": [
+            0.667,
+            2.667
+          ],
+          "verdict": "revise"
+        },
+        "material_changes": [
+          "校历版本变化: A:P=C-A1 → A:P=C-A2",
+          "可见接续凭证变化: strict 1 条、loose 1 条 → strict 1 条、loose 3 条"
+        ]
+      }
+    },
+    {
+      "claim_id": "CL2",
+      "destination": "R2",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "window": [
+        "2026-11-12",
+        "2026-11-22"
+      ],
+      "type": "net",
+      "unit": "outings",
+      "reported": 30,
+      "status": "filed",
+      "value_range": [
+        3.33,
+        4.33
+      ],
+      "scenario_ranges": {
+        "strict": [
+          4.33,
+          4.33
+        ],
+        "loose": [
+          3.33,
+          3.33
+        ]
+      },
+      "verdict": "revise",
+      "reasons": [
+        "申报值 30 超出口径范围 [3.3, 4.3]"
+      ],
+      "support": [
+        "A→R2 2026-11-13 路向关闭,该日剔除",
+        "B 2026-11-20 覆盖partial,该日不可比",
+        "B 2026-11-21 覆盖partial,该日不可比",
+        "B→R1 2026-11-20 供给受限(接待场次已满),计入但不得作对照"
+      ],
+      "offsets": [],
+      "conflicts": [
+        "与 CL1 同引来源 A 的全去向净增;同一部分净增只能使用一次,须按共同可比范围划分",
+        "与 CL3 范围相交但口径不同(net/receiving),不可互换引用"
+      ],
+      "audit": null
+    },
+    {
+      "claim_id": "CL3",
+      "destination": "R1",
+      "sources": [
+        "A"
+      ],
+      "window": [
+        "2026-11-12",
+        "2026-11-14"
+      ],
+      "type": "receiving",
+      "unit": "rooms",
+      "reported": 18,
+      "status": "filed",
+      "value_range": [
+        1.5,
+        4.5
+      ],
+      "scenario_ranges": {
+        "strict": [
+          1.5,
+          3.5
+        ],
+        "loose": [
+          1.5,
+          4.5
+        ]
+      },
+      "verdict": "revise",
+      "reasons": [
+        "申报值 18 超出口径范围 [1.5, 4.5]"
+      ],
+      "support": [],
+      "offsets": [
+        "A→R1 窗口占用 +4 间,前后肩部回落 -4 间,旺日增量被日期转移抵消",
+        "A 全去向房间净增 +1 间,小于当地增量 4 间:当地变化含目的地重新分布,不能单独作为联盟新增客流发布",
+        "A→R1 旺日 2026-11-14 超出基线 +5 间"
+      ],
+      "conflicts": [
+        "与 CL1 范围相交但口径不同(receiving/net),不可互换引用",
+        "与 CL2 范围相交但口径不同(receiving/net),不可互换引用"
+      ],
+      "audit": null
+    },
+    {
+      "claim_id": "CL4",
+      "destination": "R2",
+      "sources": [
+        "C"
+      ],
+      "window": [
+        "2026-11-25",
+        "2026-12-01"
+      ],
+      "type": "receiving",
+      "unit": "rooms",
+      "reported": 17,
+      "status": "filed",
+      "value_range": [
+        -4.75,
+        -4.75
+      ],
+      "scenario_ranges": {
+        "strict": [
+          -4.75,
+          -4.75
+        ],
+        "loose": [
+          -4.75,
+          -4.75
+        ]
+      },
+      "verdict": "revise",
+      "reasons": [
+        "申报值 17 超出口径范围 [-4.8, -4.8]"
+      ],
+      "support": [],
+      "offsets": [
+        "C→R2 旺日 2026-11-30 超出基线 +2 间"
+      ],
+      "conflicts": [],
+      "audit": null
+    }
+  ],
+  "compare": {
+    "from": "2026-11-20",
+    "to": "2026-12-10",
+    "material_changes": [
+      "校历 A:P 有效版本 C-A1 → C-A2",
+      "可见行程 440 → 894",
+      "loose 口径可见接续凭证 1 → 3"
+    ],
+    "claim_changes": [
+      {
+        "claim_id": "CL1",
+        "then": {
+          "verdict": "descriptive",
+          "range": [
+            0.0,
+            0.0
+          ]
+        },
+        "now": {
+          "verdict": "revise",
+          "range": [
+            0.67,
+            2.67
+          ]
+        }
+      },
+      {
+        "claim_id": "CL2",
+        "then": {
+          "verdict": "descriptive",
+          "range": [
+            -1.0,
+            -1.0
+          ]
+        },
+        "now": {
+          "verdict": "revise",
+          "range": [
+            3.33,
+            4.33
+          ]
+        }
+      },
+      {
+        "claim_id": "CL3",
+        "then": {
+          "verdict": "descriptive",
+          "range": [
+            0.0,
+            0.0
+          ]
+        },
+        "now": {
+          "verdict": "revise",
+          "range": [
+            1.5,
+            4.5
+          ]
+        }
+      },
+      {
+        "claim_id": "CL4",
+        "then": {
+          "verdict": "descriptive",
+          "range": [
+            0.0,
+            0.0
+          ]
+        },
+        "now": {
+          "verdict": "revise",
+          "range": [
+            -4.75,
+            -4.75
+          ]
+        }
+      }
+    ]
+  }
+}
